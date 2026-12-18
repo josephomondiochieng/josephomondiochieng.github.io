@@ -18,4 +18,14 @@ using HTML, CSS and JavaScript.
 - Contact form validation
 
 ## Live Website
+1. GitHub Profile
+
 https://github.com/josephomondiochieng
+
+2. Repository
+
+https://github.com/josephomondiochieng/josephomondiochieng.github.io
+
+3. Live Portfolio
+
+https://josephomondiochieng.github.io/
